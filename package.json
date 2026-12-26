@@ -1,0 +1,15 @@
+{
+  "name": "wuwei-campus-walk",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node test/verify.cjs",
+    "test:play": "node test/play.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9",
+    "playwright-core": "1.56.1",
+    "three": "0.180.0"
+  }
+}
